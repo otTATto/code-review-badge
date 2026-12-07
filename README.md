@@ -41,8 +41,8 @@ AI Agent を使っている人は、以下の指示をプロンプトに投げ�
    <table>
      <thead>
        <tr>
-         <th align="left">タイトル例</th>
-         <th align="left">本文例</th>
+         <th align="left">タイトル</th>
+         <th align="left">本文</th>
        </tr>
      </thead>
      <tbody>
