@@ -7,42 +7,44 @@
   <a href="https://github.com/otTATto/code-review-badge/blob/main/LICENSE"><img src="https://img.shields.io/github/license/otTATto/code-review-badge?style=for-the-badge" alt="License"></a>
 </p>
 
-GitHub などの Pull Request のコードレビュー時に、各レビューコメントに付与するバッジのコレクションです。
+English | [日本語](README.ja.md)
 
-## 使い方
+A collection of badges to put on your code review comments in GitHub pull requests and the like.
 
-### 🤖 AI Agent 向け
+## Usage
 
-AI Agent を使っている人は、以下の指示をプロンプトに投げつけるのが早いと思います😉
+### 🤖 For AI Agent Users
+
+If you use an AI agent, the quickest way is to give it the prompt below 😉
 
 ```
-ユーザーは https://github.com/otTATto/code-review-badge が気になっていますが、その内容や使い方を調べるのを面倒がっていて、あなたに助けを求めています。したがって、README の内容を踏まえて、概要や使い方を簡潔かつ明瞭にユーザーに伝えてください。もしユーザーが興味を持ってくれたなら、Saved replies の作成を薦めてほしいですが、すべてのバッジに対して作成するのは面倒なので、あなたが代わりに実行するか、それが難しい場合は、丁寧かつ具体的にユーザーに指示してください。
+The user is curious about https://github.com/otTATto/code-review-badge but doesn't want to bother reading up on what it is and how to use it, so they're asking you for help. Based on the README, explain what it is and how to use it, briefly and clearly. If the user gets interested, recommend creating saved replies. Creating one for every badge is tedious, so either do it for them, or, if you can't, walk them through it step by step in clear, specific terms.
 ```
 
-### 🚀 クイックスタート
+### 🚀 Quick Start
 
-1. 以下のように、使いたいバッジを [#バッジ一覧](#-バッジ一覧) から選んで `<img>` タグで指定します
+1. Pick a badge from the [badge list](#-badges) and add it with an `<img>` tag, like this:
 
    ```md
    <img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/q.png?raw=true" alt="Question" height=40></img>
-   これは、◯◯◯◯◯◯◯◯◯◯ですか？
+   Is this ...?
    ```
 
-2. すると、以下のようにバッジが表示されます
+2. The badge shows up like this:
 
-   ![](docs/src/preview-a-comment.ja.jpg)
+   ![](docs/src/preview-a-comment.jpg)
 
-### 🪄 もっと手軽に使う
+### 🪄 Make It Even Easier
 
-以下のように [Saved replies](https://docs.github.com/ja/get-started/writing-on-github/working-with-saved-replies/about-saved-replies) を作成しておくことで、レビューコメントを書くときに、簡単にバッジを反映させることができます。
+If you create [saved replies](https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/about-saved-replies) like the one below, you can add a badge to a review comment in a few clicks.
 
-1. https://github.com/settings/replies にアクセスし、"Add a saved reply" から、タイトルと本文を以下のように設定します
+1. Go to https://github.com/settings/replies, click "Add a saved reply", and set the title and body like this:
 
    <table>
      <thead>
        <tr>
-         <th align="left">タイトル</th>
-         <th align="left">本文</th>
+         <th align="left">Title</th>
+         <th align="left">Body</th>
        </tr>
      </thead>
      <tbody>
@@ -53,28 +55,28 @@ AI Agent を使っている人は、以下の指示をプロンプトに投げ�
      </tbody>
    </table>
 
-2. すると、レビューコメントを書くときに "Saved replies" を押下し、タイトルで検索し、保存したリプライを反映できます
+2. When you write a review comment, click "Saved replies", search by title, and pick the reply to insert it.
 
    ![](docs/src/apply-a-saved-reply.jpg)
 
 <details>
-<summary><strong>［補足］本文の末尾には改行を入れよう・height 属性を指定しよう</strong></summary>
+<summary><strong>Tips: end the body with a line break, and set the height attribute</strong></summary>
 
-- 本文の `<img>` タグの後ろに**改行**を含めておくことで、反映後にスムーズに内容を入力することができます
+- Put a **line break** after the `<img>` tag in the body, so you can start typing right away after inserting it.
 
    ![](docs/src/add-a-saved-reply.jpg)
-- `<img>` タグに `height` 属性を指定することで、バッジの高さを調整できます（オススメは 40 ～ 50 くらいです）
+- Set the `height` attribute on the `<img>` tag to adjust the badge's height (40 to 50 works well).
 
 </details>
 
 
-## 📛 バッジ一覧
+## 📛 Badges
 
 <table>
   <thead>
     <tr>
       <th></th>
-      <th align="left">イメージと <code>&lt;img&gt;</code> タグの例</th>
+      <th align="left">Image and <code>&lt;img&gt;</code> tag</th>
     </tr>
   </thead>
   <tbody>
@@ -123,16 +125,16 @@ AI Agent を使っている人は、以下の指示をプロンプトに投げ�
   </tbody>
 </table>
 
-## 💛 貢献
+## 💛 Contributing
 
 <p align="center">
-  <em>まずは、ありがとう！💛 でも、ごめんなさい…！</em>
+  <em>Thank you first of all! 💛 But I'm sorry...!</em>
 </p>
 
-あくまでも [たと](https://github.com/otTATto) の個人用の装飾として作られているので、現状、導入に手間がかかったり、使い心地の自由度が低かったりします。各バッジの画像は Figma のプライベートなプロジェクトのなかで作られており、ここには書き出された画像しか置かれていないので、リポジトリを Clone する価値はほとんどないでしょう。したがって、何か問題や要望がある場合は、ぜひ issue からお願いしますが、対応するかどうかは、だいぶ [たと](https://github.com/otTATto) の気分次第となります。ご容赦ください。
+These badges were made as personal decorations for [otTATto](https://github.com/otTATto), so for now they take some effort to set up and aren't very flexible to use. The badge images are made in a private Figma project, and this repository only holds the exported images, so there is little point in cloning it. If you run into a problem or have a request, please open an issue, but whether I act on it depends largely on my mood. Thanks for understanding.
 
-## 📜 ライセンス
+## 📜 License
 
 [CC BY 4.0](LICENSE)
 
-ただし、ここで紹介している使い方のように、このリポジトリを直接参照する形でレビューコメントなどに埋め込む場合は、**クレジット表記は不要**です。また、バッジの文字には、[SIL Open Font License 1.1](https://openfontlicense.org/) で提供されているフォント [Shrikhand](https://github.com/jonpinhorn/shrikhand)（Copyright 2015 The Shrikhand Project Authors）を使用しています。
+However, if you embed the badges in review comments and the like by referencing this repository directly, as described here, **no credit is required**. The text on the badges uses the font [Shrikhand](https://github.com/jonpinhorn/shrikhand) (Copyright 2015 The Shrikhand Project Authors), licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/).
