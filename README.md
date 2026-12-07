@@ -2,6 +2,11 @@
   <img src="docs/src/badge-for-code-review-comment.png" alt="Badge for Code Review Comment"></img>
 </p>
 
+<p align="center">
+  <a href="https://github.com/otTATto/code-review-badge/releases"><img src="https://img.shields.io/github/v/release/otTATto/code-review-badge?logo=github&style=for-the-badge" alt="GitHub Release"></a>
+  <a href="https://github.com/otTATto/code-review-badge/blob/main/LICENSE"><img src="https://img.shields.io/github/license/otTATto/code-review-badge?style=for-the-badge" alt="License"></a>
+</p>
+
 GitHub などの Pull Request のコードレビュー時に、各レビューコメントに付与するバッジのコレクションです。
 
 ## 使い方
