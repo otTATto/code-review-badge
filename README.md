@@ -38,9 +38,20 @@ AI Agent を使っている人は、以下の指示をプロンプトに投げ�
 
 1. https://github.com/settings/replies にアクセスし、"Add a saved reply" から、タイトルと本文を以下のように設定します
 
-   | タイトル例 | 本文例 |
-   | :-- | :-- |
-   | q: Question | <img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/q.png?raw=true" alt="Question" height=40></img><br> |
+   <table>
+     <thead>
+       <tr>
+         <th align="left">タイトル例</th>
+         <th align="left">本文例</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
+         <td align="left">q: Question</td>
+         <td align="left"><pre>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/q.png?raw=true" alt="Question" height=40&gt;&lt;/img&gt;&#10;&#10;</pre></td>
+       </tr>
+     </tbody>
+   </table>
 
 2. すると、レビューコメントを書くときに "Saved replies" を押下し、タイトルで検索し、保存したリプライを反映できます
 
@@ -63,40 +74,51 @@ AI Agent を使っている人は、以下の指示をプロンプトに投げ�
   <thead>
     <tr>
       <th></th>
-      <th>イメージ</th>
-      <th><code>&lt;img&gt;</code> タグの例</th>
+      <th align="left">イメージと <code>&lt;img&gt;</code> タグの例</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Q</strong></td>
-      <td><img src="src/v1/q.png" alt="Question" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/q.png?raw=true" alt="Question" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/q.png" alt="Question" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/q.png?raw=true" alt="Question" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
     <tr>
       <td><strong>FYI</strong></td>
-      <td><img src="src/v1/fyi.png" alt="For Your Information" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/fyi.png?raw=true" alt="For Your Information" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/fyi.png" alt="For Your Information" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/fyi.png?raw=true" alt="For Your Information" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
     <tr>
       <td><strong>IMO</strong></td>
-      <td><img src="src/v1/imo.png" alt="In My Opinion" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/imo.png?raw=true" alt="In My Opinion" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/imo.png" alt="In My Opinion" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/imo.png?raw=true" alt="In My Opinion" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
     <tr>
       <td><strong>NIT</strong></td>
-      <td><img src="src/v1/nit.png" alt="Nitpick" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/nit.png?raw=true" alt="Nitpick" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/nit.png" alt="Nitpick" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/nit.png?raw=true" alt="Nitpick" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
     <tr>
       <td><strong>WANT</strong></td>
-      <td><img src="src/v1/want.png" alt="Want to Do" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/want.png?raw=true" alt="Want" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/want.png" alt="Want to Do" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/want.png?raw=true" alt="Want to Do" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
     <tr>
       <td><strong>MUST</strong></td>
-      <td><img src="src/v1/must.png" alt="Must Do" height="40"></td>
-      <td><code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/must.png?raw=true" alt="Must" height=40&gt;&lt;/img&gt;</code></td>
+      <td align="left">
+        <img src="src/v1/must.png" alt="Must Do" height="40"><br>
+        <code>&lt;img src="https://github.com/otTATto/code-review-badge/blob/main/src/v1/must.png?raw=true" alt="Must Do" height=40&gt;&lt;/img&gt;</code>
+      </td>
     </tr>
   </tbody>
 </table>
